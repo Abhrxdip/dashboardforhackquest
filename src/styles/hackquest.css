@@ -1,0 +1,71 @@
+@keyframes pulseDot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.3; transform: scale(0.8); }
+}
+
+@keyframes slideInRight {
+  from { transform: translateX(20px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes barGrow {
+  from { width: 0%; }
+  to { width: var(--bar-width); }
+}
+
+@keyframes glow-pulse {
+  0%, 100% { box-shadow: 0 0 8px rgba(0, 255, 65, 0.3); }
+  50% { box-shadow: 0 0 18px rgba(0, 255, 65, 0.6); }
+}
+
+@keyframes float-particle {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes podium-glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(255, 215, 0, 0.3); }
+  50% { box-shadow: 0 0 40px rgba(255, 215, 0, 0.6); }
+}
+
+.hq-bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 1s ease;
+  animation: none;
+}
+
+.hq-bar-fill.animate {
+  animation: barGrow 1s ease forwards;
+}
+
+.hq-nft-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.hq-nft-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 255, 65, 0.1) !important;
+  border-color: rgba(0, 255, 65, 0.4) !important;
+}
+
+.hq-leaderboard-row {
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hq-feed-item {
+  animation: slideInRight 0.3s ease-out both;
+}
+
+.hq-cta-primary:hover {
+  box-shadow: 0 0 30px rgba(0, 255, 65, 0.5) !important;
+}
+
+/* Hide scrollbar cross-browser */
+.hq-scroll-hidden::-webkit-scrollbar {
+  display: none;
+}
+.hq-scroll-hidden {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
